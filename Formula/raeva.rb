@@ -1,25 +1,25 @@
 class Raeva < Formula
   desc "Raeva CLI - lockfile companion for Maven projects"
   homepage "https://raeva.io"
-  version "0.6.0"
+  version "0.6.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/raeva-io/raeva/releases/download/v0.6.0/raeva-aarch64-apple-darwin.tar.gz"
-      sha256 "600adafd1b5bdb2581eda86e2ee4796d4f502d1242732928b07a27c1387dfbda"
+      url "https://github.com/raeva-io/raeva/releases/download/v0.6.1/raeva-aarch64-apple-darwin.tar.gz"
+      sha256 "fd002095a570df217f665b2cedbcdf98a764d75a6d3276dc0a292302b65cebe9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/raeva-io/raeva/releases/download/v0.6.0/raeva-x86_64-apple-darwin.tar.gz"
-      sha256 "1023e1b3c640e506530f404ef5233e7caf59cea9bca221714461741ad197ec8e"
+      url "https://github.com/raeva-io/raeva/releases/download/v0.6.1/raeva-x86_64-apple-darwin.tar.gz"
+      sha256 "ca6567d0330119184373d558371d365e3a4e5ef004969d882ac85c9195037ade"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/raeva-io/raeva/releases/download/v0.6.0/raeva-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7508411b5acc4ac332f41bb2336ac6559022da7222388f21926bd309bc34de17"
+      url "https://github.com/raeva-io/raeva/releases/download/v0.6.1/raeva-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "79b9a6332beffd3f83b506f6069ff34a34ed4016e1f9c5c3a46f42d30cebe3b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/raeva-io/raeva/releases/download/v0.6.0/raeva-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ae4db148113c1d6bc8e4e79a36ae191b39b5fee186d090de8b0cb719f013abcf"
+      url "https://github.com/raeva-io/raeva/releases/download/v0.6.1/raeva-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "baff0732b68670f021e1a41129d9546d06f4ce9cbea3f09d88d7cde920390431"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
